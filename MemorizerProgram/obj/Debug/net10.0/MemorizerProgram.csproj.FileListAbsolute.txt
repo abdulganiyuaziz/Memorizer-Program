@@ -1,0 +1,14 @@
+C:\Users\ABDUL GANIYU\Desktop\Memorizer Program\MemorizerProgram\bin\Debug\net10.0\MemorizerProgram.exe
+C:\Users\ABDUL GANIYU\Desktop\Memorizer Program\MemorizerProgram\bin\Debug\net10.0\MemorizerProgram.deps.json
+C:\Users\ABDUL GANIYU\Desktop\Memorizer Program\MemorizerProgram\bin\Debug\net10.0\MemorizerProgram.runtimeconfig.json
+C:\Users\ABDUL GANIYU\Desktop\Memorizer Program\MemorizerProgram\bin\Debug\net10.0\MemorizerProgram.dll
+C:\Users\ABDUL GANIYU\Desktop\Memorizer Program\MemorizerProgram\bin\Debug\net10.0\MemorizerProgram.pdb
+C:\Users\ABDUL GANIYU\Desktop\Memorizer Program\MemorizerProgram\obj\Debug\net10.0\MemorizerProgram.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ABDUL GANIYU\Desktop\Memorizer Program\MemorizerProgram\obj\Debug\net10.0\MemorizerProgram.AssemblyInfoInputs.cache
+C:\Users\ABDUL GANIYU\Desktop\Memorizer Program\MemorizerProgram\obj\Debug\net10.0\MemorizerProgram.AssemblyInfo.cs
+C:\Users\ABDUL GANIYU\Desktop\Memorizer Program\MemorizerProgram\obj\Debug\net10.0\MemorizerProgram.csproj.CoreCompileInputs.cache
+C:\Users\ABDUL GANIYU\Desktop\Memorizer Program\MemorizerProgram\obj\Debug\net10.0\MemorizerProgram.dll
+C:\Users\ABDUL GANIYU\Desktop\Memorizer Program\MemorizerProgram\obj\Debug\net10.0\refint\MemorizerProgram.dll
+C:\Users\ABDUL GANIYU\Desktop\Memorizer Program\MemorizerProgram\obj\Debug\net10.0\MemorizerProgram.pdb
+C:\Users\ABDUL GANIYU\Desktop\Memorizer Program\MemorizerProgram\obj\Debug\net10.0\MemorizerProgram.genruntimeconfig.cache
+C:\Users\ABDUL GANIYU\Desktop\Memorizer Program\MemorizerProgram\obj\Debug\net10.0\ref\MemorizerProgram.dll
